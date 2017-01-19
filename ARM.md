@@ -1,2 +1,2 @@
 # Supported Boards
-- Raspberry Pi 2
+- [Raspberry Pi 2]
