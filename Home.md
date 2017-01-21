@@ -1,1 +1,3 @@
-Raptor is a weird project. I guess that's all.
+# Supported Architectures
+- [x86](https://github.com/DirectMyFile/Raptor/wiki/x86)
+- [ARM](https://github.com/DirectMyFile/Raptor/wiki/ARM)
